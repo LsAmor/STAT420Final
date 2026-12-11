@@ -1,0 +1,7 @@
+stage,n,share,scope
+1 no application event seen,77729,0.0594275674675564,first promotion
+"2 application event seen, no order",1203674,0.9202667967418013,first promotion
+"3 ordered, not shipped",26559,0.020305635790642235,first promotion
+1 no application event seen,187921,0.02742513075465701,unique promotion timestamps per journey
+"2 application event seen, no order",6506348,0.9495343502604877,unique promotion timestamps per journey
+"3 ordered, not shipped",157877,0.023040518984855256,unique promotion timestamps per journey

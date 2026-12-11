@@ -1,0 +1,31 @@
+stage,n_in_pool,n_promoted_before_shipment,n_promotion_same_time_as_shipment,n_promotion_only_after_shipment,n_no_promotion,ref_date,share_promoted_before_shipment,n_big_promotion_days_in_window,contains_candidate_wave,window_days_observed,window_cut_by_max_ts
+1 no application event seen,3424,1616.0,0.0,0.0,1808.0,2021-04-01,0.4719626168224299,2,False,30.0,False
+"2 application event seen, no order",180466,169295.0,0.0,0.0,11171.0,2021-04-01,0.9380991433289373,2,False,30.0,False
+"3 ordered, not shipped",11701,4771.0,0.0,0.0,6930.0,2021-04-01,0.40774292795487566,2,False,30.0,False
+1 no application event seen,2238,1043.0,0.0,0.0,1195.0,2021-07-01,0.46604110813226096,3,False,30.0,False
+"2 application event seen, no order",308810,208328.0,0.0,0.0,100482.0,2021-07-01,0.6746154593439332,3,False,30.0,False
+"3 ordered, not shipped",13940,5522.0,0.0,0.0,8418.0,2021-07-01,0.39612625538020085,3,False,30.0,False
+1 no application event seen,4473,2388.0,0.0,0.0,2085.0,2021-10-01,0.533869885982562,3,False,30.0,False
+"2 application event seen, no order",340093,206317.0,0.0,0.0,133776.0,2021-10-01,0.6066487696012561,3,False,30.0,False
+"3 ordered, not shipped",16546,1770.0,0.0,0.0,14776.0,2021-10-01,0.10697449534630726,3,False,30.0,False
+1 no application event seen,3333,1017.0,0.0,0.0,2316.0,2022-01-01,0.3051305130513051,0,False,30.0,False
+"2 application event seen, no order",408820,8138.0,0.0,0.0,400682.0,2022-01-01,0.01990607113154934,0,False,30.0,False
+"3 ordered, not shipped",14728,538.0,0.0,0.0,14190.0,2022-01-01,0.03652906029331885,0,False,30.0,False
+1 no application event seen,1279,461.0,0.0,0.0,818.0,2022-04-01,0.3604378420641126,2,True,30.0,False
+"2 application event seen, no order",555173,246702.0,0.0,0.0,308471.0,2022-04-01,0.4443695929016721,2,True,30.0,False
+"3 ordered, not shipped",9713,953.0,0.0,0.0,8760.0,2022-04-01,0.09811592710799959,2,True,30.0,False
+1 no application event seen,1747,623.0,0.0,0.0,1124.0,2022-07-01,0.3566113337149399,1,False,30.0,False
+"2 application event seen, no order",439582,59659.0,0.0,0.0,379923.0,2022-07-01,0.135717568053287,1,False,30.0,False
+"3 ordered, not shipped",9524,696.0,0.0,0.0,8828.0,2022-07-01,0.07307853842923141,1,False,30.0,False
+1 no application event seen,2424,887.0,0.0,0.0,1537.0,2022-10-01,0.3659240924092409,0,False,30.0,False
+"2 application event seen, no order",105562,10691.0,0.0,0.0,94871.0,2022-10-01,0.10127697466891496,0,False,30.0,False
+"3 ordered, not shipped",6219,607.0,0.0,0.0,5612.0,2022-10-01,0.09760411641743046,0,False,30.0,False
+1 no application event seen,1839,741.0,0.0,0.0,1098.0,2023-01-01,0.4029363784665579,0,False,30.0,False
+"2 application event seen, no order",164693,11455.0,0.0,0.0,153238.0,2023-01-01,0.06955365437511005,0,False,30.0,False
+"3 ordered, not shipped",8902,660.0,0.0,0.0,8242.0,2023-01-01,0.07414064255223546,0,False,30.0,False
+1 no application event seen,1065,534.0,0.0,0.0,531.0,2023-04-01,0.5014084507042254,0,False,30.0,False
+"2 application event seen, no order",106835,9520.0,0.0,0.0,97315.0,2023-04-01,0.08910937426873215,0,False,30.0,False
+"3 ordered, not shipped",5106,469.0,0.0,0.0,4637.0,2023-04-01,0.09185272228750489,0,False,30.0,False
+1 no application event seen,912,415.0,0.0,0.0,497.0,2023-07-01,0.4550438596491228,0,False,30.0,False
+"2 application event seen, no order",123362,7269.0,0.0,0.0,116093.0,2023-07-01,0.058924141956193964,0,False,30.0,False
+"3 ordered, not shipped",4703,281.0,0.0,0.0,4422.0,2023-07-01,0.059749096321496914,0,False,30.0,False

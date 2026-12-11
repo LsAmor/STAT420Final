@@ -1,0 +1,2 @@
+n_rows,n_customers,n_accounts,n_customer_account_pairs,n_ed_id,n_event_name,first_event,last_event,ts_type,time_zone
+64911906,1665688,1735457,1735767,28,28,2020-11-03 03:31:30+00:00,2023-09-20 12:29:58+00:00,TIMESTAMP WITH TIME ZONE,UTC

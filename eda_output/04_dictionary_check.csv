@@ -1,0 +1,31 @@
+ed_id,event_name,n_rows,dictionary_name,journey_id,milestone_number,stage,in_data,in_dictionary,name_matches
+1,promotion_created,6887889.0,,,,,True,False,False
+2,campaign_click,1042214.0,campaign_click,1.0,,Discover,True,True,True
+3,application_web_submit,1420199.0,application_web_submit,1.0,,Apply for Credit,True,True,True
+4,browse_products,23099680.0,browse_products,1.0,,First Purchase,True,True,True
+5,view_cart,7128768.0,view_cart,1.0,,First Purchase,True,True,True
+6,begin_checkout,2885054.0,begin_checkout,1.0,,First Purchase,True,True,True
+7,place_order_web,345773.0,place_order_web,1.0,2.0,First Purchase,True,True,True
+8,place_downpayment,428050.0,place_downpayment,1.0,4.0,Downpayment,True,True,True
+9,customer_requested_catalog_(digital),2.0,customer_requested_catalog_digital,1.0,,Discover,True,True,True
+10,fingerhut_university,180.0,fingerhut_university,1.0,,Discover,True,True,True
+11,add_to_cart,4441843.0,add_to_cart,1.0,,First Purchase,True,True,True
+12,application_web_approved,1695968.0,application_web_approved,1.0,1.0,Apply for Credit,True,True,True
+13,application_web_declined,43139.0,application_web_declined,1.0,,Apply for Credit,True,True,True
+14,application_web_pending,101.0,application_web_pending,1.0,,Apply for Credit,True,True,True
+15,application_phone_approved,42532.0,application_phone_approved,1.0,1.0,Apply for Credit,True,True,True
+16,application_phone_declined,581.0,application_phone_declined,1.0,,Apply for Credit,True,True,True
+17,application_phone_pending,3.0,application_phone_pending,1.0,,Apply for Credit,True,True,True
+18,place_order_phone,63656.0,place_order_phone,1.0,2.0,First Purchase,True,True,True
+19,application_web_view,10249155.0,application_web_view,1.0,,Apply for Credit,True,True,True
+20,catalog_(email)_(experian),580.0,catalog_email_experian,1.0,,Prospecting,True,True,True
+21,catalog_(mail),2242333.0,catalog_mail,1.0,,Prospecting,True,True,True
+22,pre-application_(3rd_party_affiliates),151175.0,pre_application_3rd_party_affiliates,1.0,,Discover,True,True,True
+23,site_registration,20490.0,site_registration,1.0,,Discover,True,True,True
+24,campaignemail_clicked,1637935.0,,,,,True,False,False
+25,,,place_downpayment_phone,1.0,4.0,Downpayment,False,True,False
+26,account_downpaymentreceived,9179.0,account_downpaymentreceived,1.0,,Downpayment,True,True,True
+27,account_downpaymentcleared,333704.0,account_downpaymentcleared,1.0,5.0,Downpayment,True,True,True
+28,order_shipped,322949.0,order_shipped,1.0,6.0,Order Shipped,True,True,True
+29,account_activitation,418774.0,account_activitation,1.0,3.0,Credit Account,True,True,True
+37,,,account_fraud_review,1.0,,Credit Account,False,True,False
