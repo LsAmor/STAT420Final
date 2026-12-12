@@ -1,0 +1,5 @@
+entry_rule,n_journeys
+any_event_before_t0,362621
+and_application_event,357632
+and_event_in_last_60_days,317441
+and_not_shipped,279357

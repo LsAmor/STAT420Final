@@ -1,0 +1,13 @@
+,"application, no order","ordered, not shipped"
+n,266482,12875
+n_promoted,194041,5289
+shipped_before_promotion,0,0
+shipped_same_time_as_promotion,0,0
+promoted_then_shipped_in_wave,0,0
+not_promoted_shipped_in_wave,0,0
+customer_action_before_promotion_in_wave,8,3
+customer_action_same_time_as_promotion,0,0
+customer_action_after_promotion_in_wave,15,3
+ordered_before_promotion_in_wave,1,0
+ordered_same_time_as_promotion,0,0
+not_promoted_customer_action_in_wave,33,3
