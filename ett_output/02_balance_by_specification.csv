@@ -1,0 +1,681 @@
+specification,stage,variable,in_z,smd_before,smd_after
+original Z: xgboost,"application, no order",days_since_first_event,True,-0.8059380862321986,0.0635397817223983
+original Z: xgboost,"application, no order",days_since_first_application,True,-0.8056932166015889,0.07200280877629257
+original Z: xgboost,"application, no order",days_since_last_event,True,-0.4702269083395465,0.028608690689580718
+original Z: xgboost,"application, no order",days_since_last_action,False,-0.5768973359128858,0.09289338694334236
+original Z: xgboost,"application, no order",never_action,False,-0.003108773197727316,0.11420854865344676
+original Z: xgboost,"application, no order",has_action_60d,False,0.4375025481882441,-0.20615227515099194
+original Z: xgboost,"application, no order",days_since_last_order,False,,
+original Z: xgboost,"application, no order",never_order,False,,
+original Z: xgboost,"application, no order",days_since_last_promo,False,-0.9200099221738199,0.08677095439610094
+original Z: xgboost,"application, no order",never_promo,False,-0.1636304405423571,-0.0047526163169966966
+original Z: xgboost,"application, no order",promoted_2021_05_14,True,1.1042595069534464,-0.08725945755672743
+original Z: xgboost,"application, no order",n_accounts_before_t0,True,-0.06894288675327244,-0.01580870466909168
+original Z: xgboost,"application, no order",n_actions_7d,True,-0.2090830334170786,-0.06146080710829636
+original Z: xgboost,"application, no order",n_actions_30d,False,0.0708911264625632,-0.13590216970025484
+original Z: xgboost,"application, no order",n_browse,False,-0.08394939717456168,-0.11388275952712133
+original Z: xgboost,"application, no order",n_add_to_cart,False,-0.09270665482003207,-0.17972530190879094
+original Z: xgboost,"application, no order",n_view_cart,False,-0.16457807400148206,-0.33523404937356127
+original Z: xgboost,"application, no order",n_checkout,False,-0.1594865543600631,-0.3429069717418317
+original Z: xgboost,"application, no order",n_promos,False,-0.34999200398857827,0.4007090385479864
+original Z: xgboost,"application, no order",n_promos_7d,False,0.49471311484064284,-0.08869883876063417
+original Z: xgboost,"application, no order",n_promos_30d,True,0.4673080832231046,-0.11617049142994806
+original Z: xgboost,"application, no order",n_catalog_mail,False,-0.5639014920893409,0.19774487707974536
+original Z: xgboost,"application, no order",n_campaign_click,False,0.08102779836923091,0.23158048957588837
+original Z: xgboost,"application, no order",n_email_click,False,0.016721798454998656,0.15201213976931538
+original Z: xgboost,"application, no order",web_approved,True,0.10788808297728919,0.014218865915404034
+original Z: xgboost,"application, no order",phone_approved,True,-0.02011960730253469,-0.005817852506328781
+original Z: xgboost,"application, no order",web_declined,True,-0.07190896135716993,-0.01812327770421838
+original Z: xgboost,"application, no order",third_party_preapplication,False,-0.019783700616577967,0.11081191023020909
+original Z: xgboost,"application, no order",web_order,False,,
+original Z: xgboost,"application, no order",phone_order,False,,
+original Z: xgboost,"application, no order",downpayment_placed,False,-0.011711305741211169,-0.11226912300187061
+original Z: xgboost,"application, no order",downpayment_cleared,False,-0.10605969294104418,-0.589225875611663
+original Z: xgboost,"application, no order",account_activated,False,-0.395253957546802,-1.1563078984247075
+original Z: xgboost,"application, no order",n_actions_days_8_to_30,True,0.21330366825597372,-0.12746048699199544
+original Z: xgboost,"ordered, not shipped",days_since_first_event,True,-0.09852236723312087,-0.022809757074706942
+original Z: xgboost,"ordered, not shipped",days_since_first_application,True,-0.09029777101370837,-0.015455746913047621
+original Z: xgboost,"ordered, not shipped",days_since_last_event,True,0.10891076058484747,-0.07502768408438959
+original Z: xgboost,"ordered, not shipped",days_since_last_action,False,0.057269009664395035,-0.09015845366161879
+original Z: xgboost,"ordered, not shipped",never_action,False,,
+original Z: xgboost,"ordered, not shipped",has_action_60d,False,-0.2298592405157512,0.16833775350026206
+original Z: xgboost,"ordered, not shipped",days_since_last_order,True,-0.08261391087387172,-0.003531311239182045
+original Z: xgboost,"ordered, not shipped",never_order,False,,
+original Z: xgboost,"ordered, not shipped",days_since_last_promo,False,-0.044741278244579484,-0.12205963022086987
+original Z: xgboost,"ordered, not shipped",never_promo,False,-0.26346689956652425,-0.11956585901784454
+original Z: xgboost,"ordered, not shipped",promoted_2021_05_14,True,0.19681986723553635,0.14173947449072996
+original Z: xgboost,"ordered, not shipped",n_accounts_before_t0,True,-0.1872536890769282,-0.018784640745529827
+original Z: xgboost,"ordered, not shipped",n_actions_7d,True,-0.13136878111955821,-0.03339515990054111
+original Z: xgboost,"ordered, not shipped",n_actions_30d,False,-0.23468208215496672,-0.039028960688559086
+original Z: xgboost,"ordered, not shipped",n_browse,False,-0.3502305522197423,0.051613480474064465
+original Z: xgboost,"ordered, not shipped",n_add_to_cart,False,-0.45743601128297606,-0.015635532391024713
+original Z: xgboost,"ordered, not shipped",n_view_cart,False,-0.5384455967512134,-0.04425044938065747
+original Z: xgboost,"ordered, not shipped",n_checkout,False,-0.6293823226693023,-0.06291470032318267
+original Z: xgboost,"ordered, not shipped",n_promos,False,0.09193223164109181,0.35400859103614957
+original Z: xgboost,"ordered, not shipped",n_promos_7d,False,-0.02306745374486866,0.04328039143780096
+original Z: xgboost,"ordered, not shipped",n_promos_30d,True,-0.05920428850208556,0.005222000143773816
+original Z: xgboost,"ordered, not shipped",n_catalog_mail,False,-0.07836431257316752,0.20872555295736075
+original Z: xgboost,"ordered, not shipped",n_campaign_click,False,-0.13781579371612748,0.17806942973596362
+original Z: xgboost,"ordered, not shipped",n_email_click,False,-0.009022533556618957,0.1969580219745256
+original Z: xgboost,"ordered, not shipped",web_approved,True,-0.41668756415505853,0.19349713744256236
+original Z: xgboost,"ordered, not shipped",phone_approved,True,0.4401732231083398,-0.1469504922997527
+original Z: xgboost,"ordered, not shipped",web_declined,True,0.03981947405892712,0.01649420152962621
+original Z: xgboost,"ordered, not shipped",third_party_preapplication,False,-0.18564995472250984,-0.09964339824494316
+original Z: xgboost,"ordered, not shipped",web_order,True,-1.3044113942643183,0.035224141321508445
+original Z: xgboost,"ordered, not shipped",phone_order,True,1.284603501472731,-0.055554068720730466
+original Z: xgboost,"ordered, not shipped",downpayment_placed,True,-0.918652013440955,0.009549056941877776
+original Z: xgboost,"ordered, not shipped",downpayment_cleared,True,-0.5529911147207067,0.00017330059386248502
+original Z: xgboost,"ordered, not shipped",account_activated,True,-1.6365397863124433,0.027713996434797106
+original Z: xgboost,"ordered, not shipped",n_actions_days_8_to_30,True,-0.21127491401219436,-0.02643830984051309
+"original Z: xgboost, PS <= 0.975","application, no order",days_since_first_event,True,-0.675690226237884,0.08092300655071796
+"original Z: xgboost, PS <= 0.975","application, no order",days_since_first_application,True,-0.6780706548765868,0.08901540563092881
+"original Z: xgboost, PS <= 0.975","application, no order",days_since_last_event,True,0.052262356093322616,-0.02164861205664736
+"original Z: xgboost, PS <= 0.975","application, no order",days_since_last_action,False,-0.4334096491061244,0.15807325269009564
+"original Z: xgboost, PS <= 0.975","application, no order",never_action,False,0.0742358873713889,0.13334219996030752
+"original Z: xgboost, PS <= 0.975","application, no order",has_action_60d,False,0.2207216710394058,-0.25916885974325515
+"original Z: xgboost, PS <= 0.975","application, no order",days_since_last_order,False,,
+"original Z: xgboost, PS <= 0.975","application, no order",never_order,False,,
+"original Z: xgboost, PS <= 0.975","application, no order",days_since_last_promo,False,-0.12492344542660723,0.0414373818062141
+"original Z: xgboost, PS <= 0.975","application, no order",never_promo,False,0.023593681328780085,-0.0337585154423606
+"original Z: xgboost, PS <= 0.975","application, no order",promoted_2021_05_14,True,0.09904099489520714,-0.012844155841884856
+"original Z: xgboost, PS <= 0.975","application, no order",n_accounts_before_t0,True,-0.06737073408146912,-0.02750304053088136
+"original Z: xgboost, PS <= 0.975","application, no order",n_actions_7d,True,-0.15880996387152457,-0.10160363690338904
+"original Z: xgboost, PS <= 0.975","application, no order",n_actions_30d,False,0.0674117181251144,-0.1722809337135437
+"original Z: xgboost, PS <= 0.975","application, no order",n_browse,False,-0.13356893320734917,-0.21024541350024628
+"original Z: xgboost, PS <= 0.975","application, no order",n_add_to_cart,False,-0.12743611402154068,-0.2680693234490866
+"original Z: xgboost, PS <= 0.975","application, no order",n_view_cart,False,-0.1996796379582119,-0.442576478215407
+"original Z: xgboost, PS <= 0.975","application, no order",n_checkout,False,-0.18510059922217414,-0.44639753100695534
+"original Z: xgboost, PS <= 0.975","application, no order",n_promos,False,-0.39455281309350126,0.4865913434535583
+"original Z: xgboost, PS <= 0.975","application, no order",n_promos_7d,False,-0.08961205535480142,-0.06136553388271714
+"original Z: xgboost, PS <= 0.975","application, no order",n_promos_30d,True,0.07691385554726338,-0.11378974638854315
+"original Z: xgboost, PS <= 0.975","application, no order",n_catalog_mail,False,-0.7107882880843548,0.3111175103286931
+"original Z: xgboost, PS <= 0.975","application, no order",n_campaign_click,False,0.07542846610149216,0.22950673929019164
+"original Z: xgboost, PS <= 0.975","application, no order",n_email_click,False,-0.02926454995031212,0.10686944550297209
+"original Z: xgboost, PS <= 0.975","application, no order",web_approved,True,0.05925645904854869,0.021356172866715838
+"original Z: xgboost, PS <= 0.975","application, no order",phone_approved,True,0.03886898347087192,-0.006334073271802994
+"original Z: xgboost, PS <= 0.975","application, no order",web_declined,True,-0.05965338482043997,-0.010992979710670443
+"original Z: xgboost, PS <= 0.975","application, no order",third_party_preapplication,False,0.0018557011875709015,0.1071037409287395
+"original Z: xgboost, PS <= 0.975","application, no order",web_order,False,,
+"original Z: xgboost, PS <= 0.975","application, no order",phone_order,False,,
+"original Z: xgboost, PS <= 0.975","application, no order",downpayment_placed,False,-0.009255062605917456,-0.016745708179261087
+"original Z: xgboost, PS <= 0.975","application, no order",downpayment_cleared,False,-0.0994343203957609,-0.37954254686230054
+"original Z: xgboost, PS <= 0.975","application, no order",account_activated,False,-0.3835889653130121,-1.3473576251823054
+"original Z: xgboost, PS <= 0.975","application, no order",n_actions_days_8_to_30,True,0.17847442640432057,-0.14715580298552683
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_first_event,True,-0.31683706769713654,0.026264090287742074
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_first_application,True,-0.3232815361775846,0.04343728672448194
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_event,True,-0.23642260733333836,-0.03892436344787675
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_action,False,-0.3528747594066912,0.012326718122165337
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",never_action,False,,
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",has_action_60d,False,0.24357527258017234,0.025227151382038605
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_order,True,-0.38813599214563116,0.08459903376361762
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",never_order,False,,
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_promo,False,-0.2838575633335327,-0.11068616753542232
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",never_promo,False,-0.11155582884600386,-0.19488464034144204
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",promoted_2021_05_14,True,0.31471056656763574,0.16459699677080408
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_accounts_before_t0,True,-0.18625932927802566,-0.026740153943358054
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_actions_7d,True,-0.026270005134634813,-0.06511850398536183
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_actions_30d,False,-0.08855322399240673,-0.08021997349595433
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_browse,False,-0.25775698646952877,0.01174745864181259
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_add_to_cart,False,-0.37230703587294456,-0.07416487895039019
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_view_cart,False,-0.44570169246152713,-0.10684378856896476
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_checkout,False,-0.525198518385889,-0.11473150538626638
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_promos,False,0.11946871446462858,0.2991114753105138
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_promos_7d,False,0.08650217745567017,0.036851437797797315
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_promos_30d,True,0.10221950991853038,-0.023557224476021474
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_catalog_mail,False,-0.0005873852782778713,0.21124759564871926
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_campaign_click,False,-0.07291117315128032,0.2051033135002884
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_email_click,False,0.07014895199368727,0.22159632365204174
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",web_approved,True,-0.28244121158258995,0.1908869617146492
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",phone_approved,True,0.3045477857068659,-0.12431605180363327
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",web_declined,True,0.09185143082549502,-0.030153168665143712
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",third_party_preapplication,False,-0.15777484947506457,-0.06532392395862742
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",web_order,True,-1.1048865135771377,0.015512801886325357
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",phone_order,True,1.0914632675988711,-0.04667211836461015
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",downpayment_placed,True,-0.8084648563142126,-0.004694706826826094
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",downpayment_cleared,True,-0.45546455616675907,-0.015751510649792695
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",account_activated,True,-1.4959081378164865,0.015765182726139106
+"original Z: xgboost, PS <= 0.975","ordered, not shipped",n_actions_days_8_to_30,True,-0.09727052012486649,-0.05699383604932879
+"original Z: xgboost, PS <= 0.950","application, no order",days_since_first_event,True,-1.1457806561999748,-0.12865062042690614
+"original Z: xgboost, PS <= 0.950","application, no order",days_since_first_application,True,-1.1737746994936051,-0.12776568412603714
+"original Z: xgboost, PS <= 0.950","application, no order",days_since_last_event,True,-0.3059348439442401,-0.10966105469835803
+"original Z: xgboost, PS <= 0.950","application, no order",days_since_last_action,False,-0.9850800804285792,-0.03294241719590196
+"original Z: xgboost, PS <= 0.950","application, no order",never_action,False,0.055160109165348484,0.11439429443652796
+"original Z: xgboost, PS <= 0.950","application, no order",has_action_60d,False,0.7328253899418096,-0.11642038003379393
+"original Z: xgboost, PS <= 0.950","application, no order",days_since_last_order,False,,
+"original Z: xgboost, PS <= 0.950","application, no order",never_order,False,,
+"original Z: xgboost, PS <= 0.950","application, no order",days_since_last_promo,False,-0.47555858804714535,-0.13367897998096978
+"original Z: xgboost, PS <= 0.950","application, no order",never_promo,False,0.6095437015015985,0.20392370444472918
+"original Z: xgboost, PS <= 0.950","application, no order",promoted_2021_05_14,True,0.006423545948651555,0.009833482829387452
+"original Z: xgboost, PS <= 0.950","application, no order",n_accounts_before_t0,True,-0.061305259328847644,-0.04292121120650546
+"original Z: xgboost, PS <= 0.950","application, no order",n_actions_7d,True,-0.050761727067313515,-0.08235246458854373
+"original Z: xgboost, PS <= 0.950","application, no order",n_actions_30d,False,0.27071212346038254,-0.08211454845948712
+"original Z: xgboost, PS <= 0.950","application, no order",n_browse,False,-0.16138384675097076,-0.2778751517758407
+"original Z: xgboost, PS <= 0.950","application, no order",n_add_to_cart,False,-0.14406324148312505,-0.3478958482269129
+"original Z: xgboost, PS <= 0.950","application, no order",n_view_cart,False,-0.21902393290221397,-0.5642213270609016
+"original Z: xgboost, PS <= 0.950","application, no order",n_checkout,False,-0.19483454657968813,-0.5636502083689434
+"original Z: xgboost, PS <= 0.950","application, no order",n_promos,False,-0.866762438846618,0.07374020200020172
+"original Z: xgboost, PS <= 0.950","application, no order",n_promos_7d,False,-0.061132462137501405,-0.03471163204827067
+"original Z: xgboost, PS <= 0.950","application, no order",n_promos_30d,True,0.264924616238009,-0.02042101989662154
+"original Z: xgboost, PS <= 0.950","application, no order",n_catalog_mail,False,-1.0857807818710585,0.08136835695193935
+"original Z: xgboost, PS <= 0.950","application, no order",n_campaign_click,False,0.10096024917171992,0.20436701589582265
+"original Z: xgboost, PS <= 0.950","application, no order",n_email_click,False,-0.023533833321485956,0.08857733418727884
+"original Z: xgboost, PS <= 0.950","application, no order",web_approved,True,0.06660488826820402,0.02517081234640832
+"original Z: xgboost, PS <= 0.950","application, no order",phone_approved,True,0.032313444739701644,0.00200208426718072
+"original Z: xgboost, PS <= 0.950","application, no order",web_declined,True,0.004864796908249812,-0.0010151559845931503
+"original Z: xgboost, PS <= 0.950","application, no order",third_party_preapplication,False,-0.006621774030476792,0.08891160091782509
+"original Z: xgboost, PS <= 0.950","application, no order",web_order,False,,
+"original Z: xgboost, PS <= 0.950","application, no order",phone_order,False,,
+"original Z: xgboost, PS <= 0.950","application, no order",downpayment_placed,False,-0.010741473991357456,-0.030311323253849717
+"original Z: xgboost, PS <= 0.950","application, no order",downpayment_cleared,False,-0.09340086356700683,-0.33257696737592607
+"original Z: xgboost, PS <= 0.950","application, no order",account_activated,False,-0.36963657098898817,-1.6515844946938645
+"original Z: xgboost, PS <= 0.950","application, no order",n_actions_days_8_to_30,True,0.35934013516414914,-0.04948446164260271
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_first_event,True,-0.47839963440992783,0.015297977243231948
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_first_application,True,-0.504705193728013,0.02056505026255597
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_event,True,-0.42562965026198385,-0.08955715673027033
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_action,False,-0.47302720222056044,-0.03207323425920402
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",never_action,False,,
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",has_action_60d,False,0.2764789049707411,0.008213743203023989
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_order,True,-0.5905175148585404,-0.01118106708627137
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",never_order,False,,
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_promo,False,-0.5868158705791986,-0.15770863534856386
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",never_promo,False,-0.042045172653245026,-0.23391003254724158
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",promoted_2021_05_14,True,0.46453540292864526,0.32326195167193705
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_accounts_before_t0,True,-0.18786107159313964,-0.044801797785862504
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_actions_7d,True,0.24032586698291533,0.016898185692168118
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_actions_30d,False,0.19479902292911114,-0.006419281669802684
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_browse,False,-0.1294151289645771,0.10286828420499139
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_add_to_cart,False,-0.2140404012466169,0.01351306543186511
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_view_cart,False,-0.28572586830396807,-0.06881090218613727
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_checkout,False,-0.33983830016468175,-0.08997071856001139
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_promos,False,0.1231119726070753,0.28581454757398767
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_promos_7d,False,0.29717093922989407,0.13390690396453647
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_promos_30d,True,0.36853395204993067,0.12127450289601018
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_catalog_mail,False,0.004147468499972565,0.20640875907919
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_campaign_click,False,-0.22448022971297593,0.07282146783057682
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_email_click,False,0.014077570394674086,0.1246080134064389
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",web_approved,True,-0.6071033389518528,0.1075718302860821
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",phone_approved,True,0.6327441962260772,-0.002756712884013172
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",web_declined,True,0.2096510187563126,-0.04957730036727649
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",third_party_preapplication,False,-0.12300515359777059,0.018516910128504527
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",web_order,True,-0.6587040761007126,0.19298788243574258
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",phone_order,True,0.6568851278566327,-0.2077864449191843
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",downpayment_placed,True,-0.5006764290836803,0.1412323644761536
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",downpayment_cleared,True,-0.17943171761283466,0.12297060279473615
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",account_activated,True,-1.0988358113179195,0.20695445999053072
+"original Z: xgboost, PS <= 0.950","ordered, not shipped",n_actions_days_8_to_30,True,0.07648647773779153,-0.021213443082282773
+"original Z: xgboost, PS <= 0.900","application, no order",days_since_first_event,True,-1.1487949013791736,-0.09194723353641286
+"original Z: xgboost, PS <= 0.900","application, no order",days_since_first_application,True,-1.1849458531493708,-0.09872528469221635
+"original Z: xgboost, PS <= 0.900","application, no order",days_since_last_event,True,-0.27891844550638306,-0.09496485448745193
+"original Z: xgboost, PS <= 0.900","application, no order",days_since_last_action,False,-1.0554800960328492,-0.06037303305726566
+"original Z: xgboost, PS <= 0.900","application, no order",never_action,False,0.015921553532128496,0.09396885761882409
+"original Z: xgboost, PS <= 0.900","application, no order",has_action_60d,False,0.8878600321514725,-0.032095377930753684
+"original Z: xgboost, PS <= 0.900","application, no order",days_since_last_order,False,,
+"original Z: xgboost, PS <= 0.900","application, no order",never_order,False,,
+"original Z: xgboost, PS <= 0.900","application, no order",days_since_last_promo,False,-0.5595682585388755,-0.1888933445969883
+"original Z: xgboost, PS <= 0.900","application, no order",never_promo,False,0.5783339118215759,0.16603171378402382
+"original Z: xgboost, PS <= 0.900","application, no order",promoted_2021_05_14,True,0.002606134284099832,0.009149111962998679
+"original Z: xgboost, PS <= 0.900","application, no order",n_accounts_before_t0,True,-0.05688989716623155,-0.056136254784033175
+"original Z: xgboost, PS <= 0.900","application, no order",n_actions_7d,True,-0.10215910275276108,-0.03689755259797607
+"original Z: xgboost, PS <= 0.900","application, no order",n_actions_30d,False,0.41985076882257194,-0.005479113687467707
+"original Z: xgboost, PS <= 0.900","application, no order",n_browse,False,-0.11426549976218062,-0.2661012287037652
+"original Z: xgboost, PS <= 0.900","application, no order",n_add_to_cart,False,-0.09459339312070757,-0.34113662934847044
+"original Z: xgboost, PS <= 0.900","application, no order",n_view_cart,False,-0.16189265670057307,-0.5744783741060008
+"original Z: xgboost, PS <= 0.900","application, no order",n_checkout,False,-0.13494907745476428,-0.5607319059282982
+"original Z: xgboost, PS <= 0.900","application, no order",n_promos,False,-0.9181538576234584,0.031215105838548925
+"original Z: xgboost, PS <= 0.900","application, no order",n_promos_7d,False,-0.12705308773707497,-0.004565118556379629
+"original Z: xgboost, PS <= 0.900","application, no order",n_promos_30d,True,0.38613213992203255,0.054421617538748975
+"original Z: xgboost, PS <= 0.900","application, no order",n_catalog_mail,False,-1.1996112975141309,0.042832622626060336
+"original Z: xgboost, PS <= 0.900","application, no order",n_campaign_click,False,0.0668822725241283,0.17047372133811362
+"original Z: xgboost, PS <= 0.900","application, no order",n_email_click,False,0.010550498232777981,0.11307082241780449
+"original Z: xgboost, PS <= 0.900","application, no order",web_approved,True,0.013696503992911628,0.0038336978305414564
+"original Z: xgboost, PS <= 0.900","application, no order",phone_approved,True,0.09666984387684933,0.03783544749739027
+"original Z: xgboost, PS <= 0.900","application, no order",web_declined,True,0.0770165629977362,0.033486339285203955
+"original Z: xgboost, PS <= 0.900","application, no order",third_party_preapplication,False,-0.04637325342148261,0.07120783514130508
+"original Z: xgboost, PS <= 0.900","application, no order",web_order,False,,
+"original Z: xgboost, PS <= 0.900","application, no order",phone_order,False,,
+"original Z: xgboost, PS <= 0.900","application, no order",downpayment_placed,False,-0.01089106415803619,-0.04029898714140114
+"original Z: xgboost, PS <= 0.900","application, no order",downpayment_cleared,False,-0.09097518284799437,-0.3593649047202658
+"original Z: xgboost, PS <= 0.900","application, no order",account_activated,False,-0.3566082875133531,-1.6956264941614498
+"original Z: xgboost, PS <= 0.900","application, no order",n_actions_days_8_to_30,True,0.571571304668535,0.01581707496033173
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_first_event,True,-0.44217024171567226,-0.06300703248123371
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_first_application,True,-0.4747501303993785,-0.049069201277410456
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_event,True,-0.5558436843172591,-0.08906885955729477
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_action,False,-0.5210470095837766,-0.05641736469675759
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",never_action,False,,
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",has_action_60d,False,0.24062140477666005,0.05643034599897087
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_order,True,-0.58914124804595,-0.023368589037553726
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",never_order,False,,
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_promo,False,-0.5369270455819034,-0.046297175415240116
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",never_promo,False,-0.31480095154976623,-0.10650731080719772
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",promoted_2021_05_14,True,0.04656299720938468,0.005580876633984249
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_accounts_before_t0,True,-0.18503847277623253,-0.08825457447900241
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_actions_7d,True,0.47293228414776284,-0.12213684285929703
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_actions_30d,False,0.33896423484438326,-0.1466573510198152
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_browse,False,-0.08454112060043217,-0.09171995282828221
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_add_to_cart,False,-0.09335186122222645,-0.12766157793150745
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_view_cart,False,-0.14891259519398645,-0.24388405420022186
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_checkout,False,-0.16026202035743756,-0.25287990550982126
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_promos,False,0.3128350273933656,0.12693901744508204
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_promos_7d,False,0.34306414480969727,-0.026572698145843943
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_promos_30d,True,0.4919666904474738,-0.0240594978070784
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_catalog_mail,False,-0.11413699151191403,0.03553628471852847
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_campaign_click,False,-0.0663708716557017,-0.024344970879128233
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_email_click,False,0.05038399163048488,-0.05120779486135515
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",web_approved,True,-0.24664116272834016,0.09273655631020294
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",phone_approved,True,0.2686667679173233,0.11535988274012787
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",web_declined,True,0.3444706957827987,-0.07477798768487433
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",third_party_preapplication,False,-0.09307310485776255,-0.10611435681399971
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",web_order,True,-0.1643985198556158,-0.026167336346950613
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",phone_order,True,0.18357649568579887,0.006819204477886248
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",downpayment_placed,True,-0.29508633824452585,-0.07839774704792243
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",downpayment_cleared,True,0.023161350326309702,0.0008728408035683764
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",account_activated,True,-0.7786029964533123,0.03692257538988252
+"original Z: xgboost, PS <= 0.900","ordered, not shipped",n_actions_days_8_to_30,True,0.09185515009320794,-0.10186976293244629
+original Z: logistic,"application, no order",days_since_first_event,True,-0.8059380862321986,0.3220452935739148
+original Z: logistic,"application, no order",days_since_first_application,True,-0.8056932166015889,0.32817590887887416
+original Z: logistic,"application, no order",days_since_last_event,True,-0.4702269083395465,0.23184482279720428
+original Z: logistic,"application, no order",days_since_last_action,False,-0.5768973359128858,0.21940339412736418
+original Z: logistic,"application, no order",never_action,False,-0.003108773197727316,0.025844080436455863
+original Z: logistic,"application, no order",has_action_60d,False,0.4375025481882441,-0.2743040821738915
+original Z: logistic,"application, no order",days_since_last_order,False,,
+original Z: logistic,"application, no order",never_order,False,,
+original Z: logistic,"application, no order",days_since_last_promo,False,-0.9200099221738199,0.2631539415952261
+original Z: logistic,"application, no order",never_promo,False,-0.1636304405423571,-0.41241868626338796
+original Z: logistic,"application, no order",promoted_2021_05_14,True,1.1042595069534464,-0.08555122872196043
+original Z: logistic,"application, no order",n_accounts_before_t0,True,-0.06894288675327244,0.0011710618476851212
+original Z: logistic,"application, no order",n_actions_7d,True,-0.2090830334170786,-0.04907379683406792
+original Z: logistic,"application, no order",n_actions_30d,False,0.0708911264625632,-0.30014689408806766
+original Z: logistic,"application, no order",n_browse,False,-0.08394939717456168,0.015497502068531658
+original Z: logistic,"application, no order",n_add_to_cart,False,-0.09270665482003207,-0.05152263731076523
+original Z: logistic,"application, no order",n_view_cart,False,-0.16457807400148206,-0.15414456330802037
+original Z: logistic,"application, no order",n_checkout,False,-0.1594865543600631,-0.18225311147622036
+original Z: logistic,"application, no order",n_promos,False,-0.34999200398857827,0.4479266324562113
+original Z: logistic,"application, no order",n_promos_7d,False,0.49471311484064284,-0.10566562549303705
+original Z: logistic,"application, no order",n_promos_30d,True,0.4673080832231046,-0.1643599562511232
+original Z: logistic,"application, no order",n_catalog_mail,False,-0.5639014920893409,0.13898994762375239
+original Z: logistic,"application, no order",n_campaign_click,False,0.08102779836923091,0.1592469454580344
+original Z: logistic,"application, no order",n_email_click,False,0.016721798454998656,0.14454414727814716
+original Z: logistic,"application, no order",web_approved,True,0.10788808297728919,0.006292156751207395
+original Z: logistic,"application, no order",phone_approved,True,-0.02011960730253469,-0.126782452846815
+original Z: logistic,"application, no order",web_declined,True,-0.07190896135716993,-0.03821915655369391
+original Z: logistic,"application, no order",third_party_preapplication,False,-0.019783700616577967,0.052710498341749686
+original Z: logistic,"application, no order",web_order,False,,
+original Z: logistic,"application, no order",phone_order,False,,
+original Z: logistic,"application, no order",downpayment_placed,False,-0.011711305741211169,-0.060164594137529705
+original Z: logistic,"application, no order",downpayment_cleared,False,-0.10605969294104418,-0.29745920542820276
+original Z: logistic,"application, no order",account_activated,False,-0.395253957546802,-0.9747526445407172
+original Z: logistic,"application, no order",n_actions_days_8_to_30,True,0.21330366825597372,-0.334267903963896
+original Z: logistic,"ordered, not shipped",days_since_first_event,True,-0.09852236723312087,0.6402212016271058
+original Z: logistic,"ordered, not shipped",days_since_first_application,True,-0.09029777101370837,0.6533195196331404
+original Z: logistic,"ordered, not shipped",days_since_last_event,True,0.10891076058484747,0.7790878890397509
+original Z: logistic,"ordered, not shipped",days_since_last_action,False,0.057269009664395035,0.6186301376384588
+original Z: logistic,"ordered, not shipped",never_action,False,,
+original Z: logistic,"ordered, not shipped",has_action_60d,False,-0.2298592405157512,-0.431602234151914
+original Z: logistic,"ordered, not shipped",days_since_last_order,True,-0.08261391087387172,0.7037431249086739
+original Z: logistic,"ordered, not shipped",never_order,False,,
+original Z: logistic,"ordered, not shipped",days_since_last_promo,False,-0.044741278244579484,0.771535568672345
+original Z: logistic,"ordered, not shipped",never_promo,False,-0.26346689956652425,-0.5619238829756219
+original Z: logistic,"ordered, not shipped",promoted_2021_05_14,True,0.19681986723553635,-0.017290861753010804
+original Z: logistic,"ordered, not shipped",n_accounts_before_t0,True,-0.1872536890769282,-0.0011723988651189054
+original Z: logistic,"ordered, not shipped",n_actions_7d,True,-0.13136878111955821,-0.7303987959385638
+original Z: logistic,"ordered, not shipped",n_actions_30d,False,-0.23468208215496672,-0.4082370281010381
+original Z: logistic,"ordered, not shipped",n_browse,False,-0.3502305522197423,-0.055381591027258065
+original Z: logistic,"ordered, not shipped",n_add_to_cart,False,-0.45743601128297606,-0.13523258676365477
+original Z: logistic,"ordered, not shipped",n_view_cart,False,-0.5384455967512134,-0.04512508246189885
+original Z: logistic,"ordered, not shipped",n_checkout,False,-0.6293823226693023,-0.07711368694852228
+original Z: logistic,"ordered, not shipped",n_promos,False,0.09193223164109181,0.1397968601992085
+original Z: logistic,"ordered, not shipped",n_promos_7d,False,-0.02306745374486866,-1.0843779204955257
+original Z: logistic,"ordered, not shipped",n_promos_30d,True,-0.05920428850208556,-0.7188747607965237
+original Z: logistic,"ordered, not shipped",n_catalog_mail,False,-0.07836431257316752,-0.0007660317612730375
+original Z: logistic,"ordered, not shipped",n_campaign_click,False,-0.13781579371612748,0.023562460517854364
+original Z: logistic,"ordered, not shipped",n_email_click,False,-0.009022533556618957,0.11012347362411044
+original Z: logistic,"ordered, not shipped",web_approved,True,-0.41668756415505853,0.09823414567701137
+original Z: logistic,"ordered, not shipped",phone_approved,True,0.4401732231083398,-0.09891245281769391
+original Z: logistic,"ordered, not shipped",web_declined,True,0.03981947405892712,-0.09829251624126138
+original Z: logistic,"ordered, not shipped",third_party_preapplication,False,-0.18564995472250984,-0.00893380158189007
+original Z: logistic,"ordered, not shipped",web_order,True,-1.3044113942643183,0.003247670837872538
+original Z: logistic,"ordered, not shipped",phone_order,True,1.284603501472731,0.010673512812321621
+original Z: logistic,"ordered, not shipped",downpayment_placed,True,-0.918652013440955,0.159884073687639
+original Z: logistic,"ordered, not shipped",downpayment_cleared,True,-0.5529911147207067,0.1594382660339085
+original Z: logistic,"ordered, not shipped",account_activated,True,-1.6365397863124433,0.23287192690594835
+original Z: logistic,"ordered, not shipped",n_actions_days_8_to_30,True,-0.21127491401219436,0.010500349890315263
+revised Z: xgboost,"application, no order",days_since_first_event,True,-0.8059380862321986,0.0659343012495124
+revised Z: xgboost,"application, no order",days_since_first_application,True,-0.8056932166015889,0.07723309254684986
+revised Z: xgboost,"application, no order",days_since_last_event,True,-0.4702269083395465,0.040534548317725565
+revised Z: xgboost,"application, no order",days_since_last_action,False,-0.5768973359128858,0.07581078834975713
+revised Z: xgboost,"application, no order",never_action,False,-0.003108773197727316,0.12504775690346598
+revised Z: xgboost,"application, no order",has_action_60d,False,0.4375025481882441,-0.19698895220031923
+revised Z: xgboost,"application, no order",days_since_last_order,False,,
+revised Z: xgboost,"application, no order",never_order,False,,
+revised Z: xgboost,"application, no order",days_since_last_promo,False,-0.9200099221738199,0.11643810361909387
+revised Z: xgboost,"application, no order",never_promo,False,-0.1636304405423571,-0.08677295630095853
+revised Z: xgboost,"application, no order",promoted_2021_05_14,True,1.1042595069534464,-0.08912908227262464
+revised Z: xgboost,"application, no order",n_accounts_before_t0,True,-0.06894288675327244,-0.17403970628154167
+revised Z: xgboost,"application, no order",n_actions_7d,True,-0.2090830334170786,-0.020789705217263827
+revised Z: xgboost,"application, no order",n_actions_30d,False,0.0708911264625632,-0.040184594605435615
+revised Z: xgboost,"application, no order",n_browse,False,-0.08394939717456168,-0.03553126780740193
+revised Z: xgboost,"application, no order",n_add_to_cart,False,-0.09270665482003207,-0.029729682860762205
+revised Z: xgboost,"application, no order",n_view_cart,False,-0.16457807400148206,-0.05476105655158099
+revised Z: xgboost,"application, no order",n_checkout,False,-0.1594865543600631,-0.038727061610692996
+revised Z: xgboost,"application, no order",n_promos,False,-0.34999200398857827,0.5226891658109278
+revised Z: xgboost,"application, no order",n_promos_7d,False,0.49471311484064284,-0.07699169865082318
+revised Z: xgboost,"application, no order",n_promos_30d,True,0.4673080832231046,-0.03018608487700638
+revised Z: xgboost,"application, no order",n_catalog_mail,False,-0.5639014920893409,0.23379799468407322
+revised Z: xgboost,"application, no order",n_campaign_click,False,0.08102779836923091,0.28179816128549634
+revised Z: xgboost,"application, no order",n_email_click,False,0.016721798454998656,0.2582504442359608
+revised Z: xgboost,"application, no order",web_approved,True,0.10788808297728919,0.0012840807382943633
+revised Z: xgboost,"application, no order",phone_approved,True,-0.02011960730253469,0.011306519578014094
+revised Z: xgboost,"application, no order",web_declined,True,-0.07190896135716993,-0.015331345349492521
+revised Z: xgboost,"application, no order",third_party_preapplication,False,-0.019783700616577967,0.13088504821741997
+revised Z: xgboost,"application, no order",web_order,False,,
+revised Z: xgboost,"application, no order",phone_order,False,,
+revised Z: xgboost,"application, no order",downpayment_placed,False,-0.011711305741211169,0.00029023253383150913
+revised Z: xgboost,"application, no order",downpayment_cleared,False,-0.10605969294104418,-0.0031216050099738732
+revised Z: xgboost,"application, no order",account_activated,True,-0.395253957546802,-0.0047377204142900016
+revised Z: xgboost,"application, no order",n_actions_days_8_to_30,True,0.21330366825597372,-0.03609547811864459
+revised Z: xgboost,"ordered, not shipped",days_since_first_event,True,-0.09852236723312087,-0.022809757074706942
+revised Z: xgboost,"ordered, not shipped",days_since_first_application,True,-0.09029777101370837,-0.015455746913047621
+revised Z: xgboost,"ordered, not shipped",days_since_last_event,True,0.10891076058484747,-0.07502768408438959
+revised Z: xgboost,"ordered, not shipped",days_since_last_action,False,0.057269009664395035,-0.09015845366161879
+revised Z: xgboost,"ordered, not shipped",never_action,False,,
+revised Z: xgboost,"ordered, not shipped",has_action_60d,False,-0.2298592405157512,0.16833775350026206
+revised Z: xgboost,"ordered, not shipped",days_since_last_order,True,-0.08261391087387172,-0.003531311239182045
+revised Z: xgboost,"ordered, not shipped",never_order,False,,
+revised Z: xgboost,"ordered, not shipped",days_since_last_promo,False,-0.044741278244579484,-0.12205963022086987
+revised Z: xgboost,"ordered, not shipped",never_promo,False,-0.26346689956652425,-0.11956585901784454
+revised Z: xgboost,"ordered, not shipped",promoted_2021_05_14,True,0.19681986723553635,0.14173947449072996
+revised Z: xgboost,"ordered, not shipped",n_accounts_before_t0,True,-0.1872536890769282,-0.018784640745529827
+revised Z: xgboost,"ordered, not shipped",n_actions_7d,True,-0.13136878111955821,-0.03339515990054111
+revised Z: xgboost,"ordered, not shipped",n_actions_30d,False,-0.23468208215496672,-0.039028960688559086
+revised Z: xgboost,"ordered, not shipped",n_browse,False,-0.3502305522197423,0.051613480474064465
+revised Z: xgboost,"ordered, not shipped",n_add_to_cart,False,-0.45743601128297606,-0.015635532391024713
+revised Z: xgboost,"ordered, not shipped",n_view_cart,False,-0.5384455967512134,-0.04425044938065747
+revised Z: xgboost,"ordered, not shipped",n_checkout,False,-0.6293823226693023,-0.06291470032318267
+revised Z: xgboost,"ordered, not shipped",n_promos,False,0.09193223164109181,0.35400859103614957
+revised Z: xgboost,"ordered, not shipped",n_promos_7d,False,-0.02306745374486866,0.04328039143780096
+revised Z: xgboost,"ordered, not shipped",n_promos_30d,True,-0.05920428850208556,0.005222000143773816
+revised Z: xgboost,"ordered, not shipped",n_catalog_mail,False,-0.07836431257316752,0.20872555295736075
+revised Z: xgboost,"ordered, not shipped",n_campaign_click,False,-0.13781579371612748,0.17806942973596362
+revised Z: xgboost,"ordered, not shipped",n_email_click,False,-0.009022533556618957,0.1969580219745256
+revised Z: xgboost,"ordered, not shipped",web_approved,True,-0.41668756415505853,0.19349713744256236
+revised Z: xgboost,"ordered, not shipped",phone_approved,True,0.4401732231083398,-0.1469504922997527
+revised Z: xgboost,"ordered, not shipped",web_declined,True,0.03981947405892712,0.01649420152962621
+revised Z: xgboost,"ordered, not shipped",third_party_preapplication,False,-0.18564995472250984,-0.09964339824494316
+revised Z: xgboost,"ordered, not shipped",web_order,True,-1.3044113942643183,0.035224141321508445
+revised Z: xgboost,"ordered, not shipped",phone_order,True,1.284603501472731,-0.055554068720730466
+revised Z: xgboost,"ordered, not shipped",downpayment_placed,True,-0.918652013440955,0.009549056941877776
+revised Z: xgboost,"ordered, not shipped",downpayment_cleared,True,-0.5529911147207067,0.00017330059386248502
+revised Z: xgboost,"ordered, not shipped",account_activated,True,-1.6365397863124433,0.027713996434797106
+revised Z: xgboost,"ordered, not shipped",n_actions_days_8_to_30,True,-0.21127491401219436,-0.02643830984051309
+"revised Z: xgboost, PS <= 0.975","application, no order",days_since_first_event,True,-0.7045309526223809,0.052271078274535615
+"revised Z: xgboost, PS <= 0.975","application, no order",days_since_first_application,True,-0.7113008959425381,0.0637787875739622
+"revised Z: xgboost, PS <= 0.975","application, no order",days_since_last_event,True,0.23332462299087933,0.06724118229699216
+"revised Z: xgboost, PS <= 0.975","application, no order",days_since_last_action,False,-0.3970835747341723,0.1704224781148972
+"revised Z: xgboost, PS <= 0.975","application, no order",never_action,False,0.11146560254385388,0.1725453483144382
+"revised Z: xgboost, PS <= 0.975","application, no order",has_action_60d,False,0.1774543454775246,-0.2574886267916483
+"revised Z: xgboost, PS <= 0.975","application, no order",days_since_last_order,False,,
+"revised Z: xgboost, PS <= 0.975","application, no order",never_order,False,,
+"revised Z: xgboost, PS <= 0.975","application, no order",days_since_last_promo,False,-0.04682801144173631,0.019645125033915335
+"revised Z: xgboost, PS <= 0.975","application, no order",never_promo,False,0.08850710254987995,-0.16406868808586783
+"revised Z: xgboost, PS <= 0.975","application, no order",promoted_2021_05_14,True,-0.010270204385091478,0.003403765945909237
+"revised Z: xgboost, PS <= 0.975","application, no order",n_accounts_before_t0,True,-0.06897355683328055,-0.32573702008643846
+"revised Z: xgboost, PS <= 0.975","application, no order",n_actions_7d,True,-0.19374966065545826,-0.09011887864936845
+"revised Z: xgboost, PS <= 0.975","application, no order",n_actions_30d,False,-0.03599421064978374,-0.13121658459016863
+"revised Z: xgboost, PS <= 0.975","application, no order",n_browse,False,-0.24130893154637748,-0.1799131145958324
+"revised Z: xgboost, PS <= 0.975","application, no order",n_add_to_cart,False,-0.208270661259589,-0.13984925901714024
+"revised Z: xgboost, PS <= 0.975","application, no order",n_view_cart,False,-0.2842011325403087,-0.17201848353782484
+"revised Z: xgboost, PS <= 0.975","application, no order",n_checkout,False,-0.2453745436147924,-0.1407550933259699
+"revised Z: xgboost, PS <= 0.975","application, no order",n_promos,False,-0.49795618410563125,0.5674639038724947
+"revised Z: xgboost, PS <= 0.975","application, no order",n_promos_7d,False,-0.16415885919891757,-0.0509404985000823
+"revised Z: xgboost, PS <= 0.975","application, no order",n_promos_30d,True,-0.021956225563896772,-0.08388932877630462
+"revised Z: xgboost, PS <= 0.975","application, no order",n_catalog_mail,False,-0.8553004914586969,0.29087545459173997
+"revised Z: xgboost, PS <= 0.975","application, no order",n_campaign_click,False,0.07760058591055005,0.2854130797295044
+"revised Z: xgboost, PS <= 0.975","application, no order",n_email_click,False,-0.09682866278966341,0.14970987100890062
+"revised Z: xgboost, PS <= 0.975","application, no order",web_approved,True,0.0411471625389599,-0.011837876992440306
+"revised Z: xgboost, PS <= 0.975","application, no order",phone_approved,True,0.06016314477231179,0.037803759142559214
+"revised Z: xgboost, PS <= 0.975","application, no order",web_declined,True,-0.05417401575757104,-0.001819691554703965
+"revised Z: xgboost, PS <= 0.975","application, no order",third_party_preapplication,False,0.006300616536700191,0.13012351735322164
+"revised Z: xgboost, PS <= 0.975","application, no order",web_order,False,,
+"revised Z: xgboost, PS <= 0.975","application, no order",phone_order,False,,
+"revised Z: xgboost, PS <= 0.975","application, no order",downpayment_placed,False,-0.011179945865324593,0.0005314872987523165
+"revised Z: xgboost, PS <= 0.975","application, no order",downpayment_cleared,False,-0.10649410099765835,-0.0058044955637006415
+"revised Z: xgboost, PS <= 0.975","application, no order",account_activated,True,-0.39225576597428946,-0.008879224438421509
+"revised Z: xgboost, PS <= 0.975","application, no order",n_actions_days_8_to_30,True,0.07429224310022932,-0.10432781984939775
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_first_event,True,-0.31683706769713654,0.026264090287742074
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_first_application,True,-0.3232815361775846,0.04343728672448194
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_event,True,-0.23642260733333836,-0.03892436344787675
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_action,False,-0.3528747594066912,0.012326718122165337
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",never_action,False,,
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",has_action_60d,False,0.24357527258017234,0.025227151382038605
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_order,True,-0.38813599214563116,0.08459903376361762
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",never_order,False,,
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",days_since_last_promo,False,-0.2838575633335327,-0.11068616753542232
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",never_promo,False,-0.11155582884600386,-0.19488464034144204
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",promoted_2021_05_14,True,0.31471056656763574,0.16459699677080408
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_accounts_before_t0,True,-0.18625932927802566,-0.026740153943358054
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_actions_7d,True,-0.026270005134634813,-0.06511850398536183
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_actions_30d,False,-0.08855322399240673,-0.08021997349595433
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_browse,False,-0.25775698646952877,0.01174745864181259
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_add_to_cart,False,-0.37230703587294456,-0.07416487895039019
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_view_cart,False,-0.44570169246152713,-0.10684378856896476
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_checkout,False,-0.525198518385889,-0.11473150538626638
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_promos,False,0.11946871446462858,0.2991114753105138
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_promos_7d,False,0.08650217745567017,0.036851437797797315
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_promos_30d,True,0.10221950991853038,-0.023557224476021474
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_catalog_mail,False,-0.0005873852782778713,0.21124759564871926
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_campaign_click,False,-0.07291117315128032,0.2051033135002884
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_email_click,False,0.07014895199368727,0.22159632365204174
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",web_approved,True,-0.28244121158258995,0.1908869617146492
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",phone_approved,True,0.3045477857068659,-0.12431605180363327
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",web_declined,True,0.09185143082549502,-0.030153168665143712
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",third_party_preapplication,False,-0.15777484947506457,-0.06532392395862742
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",web_order,True,-1.1048865135771377,0.015512801886325357
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",phone_order,True,1.0914632675988711,-0.04667211836461015
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",downpayment_placed,True,-0.8084648563142126,-0.004694706826826094
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",downpayment_cleared,True,-0.45546455616675907,-0.015751510649792695
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",account_activated,True,-1.4959081378164865,0.015765182726139106
+"revised Z: xgboost, PS <= 0.975","ordered, not shipped",n_actions_days_8_to_30,True,-0.09727052012486649,-0.05699383604932879
+"revised Z: xgboost, PS <= 0.950","application, no order",days_since_first_event,True,-1.2088111274120001,-0.16460812908144867
+"revised Z: xgboost, PS <= 0.950","application, no order",days_since_first_application,True,-1.2528367140395964,-0.17262764109187606
+"revised Z: xgboost, PS <= 0.950","application, no order",days_since_last_event,True,-0.38434614619122387,-0.14687834277314787
+"revised Z: xgboost, PS <= 0.950","application, no order",days_since_last_action,False,-1.0666470014974563,-0.06894044641197457
+"revised Z: xgboost, PS <= 0.950","application, no order",never_action,False,0.04670162439674909,0.13616479654967983
+"revised Z: xgboost, PS <= 0.950","application, no order",has_action_60d,False,0.8310100671845145,-0.06604110450063888
+"revised Z: xgboost, PS <= 0.950","application, no order",days_since_last_order,False,,
+"revised Z: xgboost, PS <= 0.950","application, no order",never_order,False,,
+"revised Z: xgboost, PS <= 0.950","application, no order",days_since_last_promo,False,-0.588812685042533,-0.19227825455891803
+"revised Z: xgboost, PS <= 0.950","application, no order",never_promo,False,0.7437812803393182,0.047876108734783
+"revised Z: xgboost, PS <= 0.950","application, no order",promoted_2021_05_14,True,-0.0028343627607214333,0.008390198976725997
+"revised Z: xgboost, PS <= 0.950","application, no order",n_accounts_before_t0,True,-0.06849856402582576,-0.4943733061645279
+"revised Z: xgboost, PS <= 0.950","application, no order",n_actions_7d,True,-0.018526682888155996,-0.04840783407438084
+"revised Z: xgboost, PS <= 0.950","application, no order",n_actions_30d,False,0.309240207300187,-0.04304052176061471
+"revised Z: xgboost, PS <= 0.950","application, no order",n_browse,False,-0.1797790114837997,-0.20718834118060303
+"revised Z: xgboost, PS <= 0.950","application, no order",n_add_to_cart,False,-0.15709918167042616,-0.17395455342328095
+"revised Z: xgboost, PS <= 0.950","application, no order",n_view_cart,False,-0.23084363086359486,-0.23066864873293064
+"revised Z: xgboost, PS <= 0.950","application, no order",n_checkout,False,-0.19891003051731942,-0.1842674958424542
+"revised Z: xgboost, PS <= 0.950","application, no order",n_promos,False,-0.97912108481396,0.13367409287526652
+"revised Z: xgboost, PS <= 0.950","application, no order",n_promos_7d,False,-0.038963452008674695,-0.006615048309586383
+"revised Z: xgboost, PS <= 0.950","application, no order",n_promos_30d,True,0.31322521970337985,0.0383882130794927
+"revised Z: xgboost, PS <= 0.950","application, no order",n_catalog_mail,False,-1.1791111456753325,0.07292982485003181
+"revised Z: xgboost, PS <= 0.950","application, no order",n_campaign_click,False,0.093420319246583,0.26135592001543057
+"revised Z: xgboost, PS <= 0.950","application, no order",n_email_click,False,-0.026752468082088476,0.19429259136400848
+"revised Z: xgboost, PS <= 0.950","application, no order",web_approved,True,0.0429287264296415,-0.013084836315330637
+"revised Z: xgboost, PS <= 0.950","application, no order",phone_approved,True,0.06001994797426773,0.054701515357789464
+"revised Z: xgboost, PS <= 0.950","application, no order",web_declined,True,0.029661976807298672,0.020919067083814573
+"revised Z: xgboost, PS <= 0.950","application, no order",third_party_preapplication,False,-0.017157974626771086,0.12332939307834336
+"revised Z: xgboost, PS <= 0.950","application, no order",web_order,False,,
+"revised Z: xgboost, PS <= 0.950","application, no order",phone_order,False,,
+"revised Z: xgboost, PS <= 0.950","application, no order",downpayment_placed,False,-0.00953319660320553,0.0018195827643580317
+"revised Z: xgboost, PS <= 0.950","application, no order",downpayment_cleared,False,-0.10658644077823973,-0.00863692202410867
+"revised Z: xgboost, PS <= 0.950","application, no order",account_activated,True,-0.3793944305068228,-0.004463913375654741
+"revised Z: xgboost, PS <= 0.950","application, no order",n_actions_days_8_to_30,True,0.38645758555074794,-0.022745513498610894
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_first_event,True,-0.47839963440992783,0.015297977243231948
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_first_application,True,-0.504705193728013,0.02056505026255597
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_event,True,-0.42562965026198385,-0.08955715673027033
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_action,False,-0.47302720222056044,-0.03207323425920402
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",never_action,False,,
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",has_action_60d,False,0.2764789049707411,0.008213743203023989
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_order,True,-0.5905175148585404,-0.01118106708627137
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",never_order,False,,
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",days_since_last_promo,False,-0.5868158705791986,-0.15770863534856386
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",never_promo,False,-0.042045172653245026,-0.23391003254724158
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",promoted_2021_05_14,True,0.46453540292864526,0.32326195167193705
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_accounts_before_t0,True,-0.18786107159313964,-0.044801797785862504
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_actions_7d,True,0.24032586698291533,0.016898185692168118
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_actions_30d,False,0.19479902292911114,-0.006419281669802684
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_browse,False,-0.1294151289645771,0.10286828420499139
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_add_to_cart,False,-0.2140404012466169,0.01351306543186511
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_view_cart,False,-0.28572586830396807,-0.06881090218613727
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_checkout,False,-0.33983830016468175,-0.08997071856001139
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_promos,False,0.1231119726070753,0.28581454757398767
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_promos_7d,False,0.29717093922989407,0.13390690396453647
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_promos_30d,True,0.36853395204993067,0.12127450289601018
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_catalog_mail,False,0.004147468499972565,0.20640875907919
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_campaign_click,False,-0.22448022971297593,0.07282146783057682
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_email_click,False,0.014077570394674086,0.1246080134064389
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",web_approved,True,-0.6071033389518528,0.1075718302860821
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",phone_approved,True,0.6327441962260772,-0.002756712884013172
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",web_declined,True,0.2096510187563126,-0.04957730036727649
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",third_party_preapplication,False,-0.12300515359777059,0.018516910128504527
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",web_order,True,-0.6587040761007126,0.19298788243574258
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",phone_order,True,0.6568851278566327,-0.2077864449191843
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",downpayment_placed,True,-0.5006764290836803,0.1412323644761536
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",downpayment_cleared,True,-0.17943171761283466,0.12297060279473615
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",account_activated,True,-1.0988358113179195,0.20695445999053072
+"revised Z: xgboost, PS <= 0.950","ordered, not shipped",n_actions_days_8_to_30,True,0.07648647773779153,-0.021213443082282773
+"revised Z: xgboost, PS <= 0.900","application, no order",days_since_first_event,True,-1.085372648051818,-0.007204661640302378
+"revised Z: xgboost, PS <= 0.900","application, no order",days_since_first_application,True,-1.1514252484580563,-0.018598022789065877
+"revised Z: xgboost, PS <= 0.900","application, no order",days_since_last_event,True,-0.26264130398472146,-0.032884513375884154
+"revised Z: xgboost, PS <= 0.900","application, no order",days_since_last_action,False,-0.9944561898094144,-0.022594078073624634
+"revised Z: xgboost, PS <= 0.900","application, no order",never_action,False,0.10863621667788283,0.15449179426118084
+"revised Z: xgboost, PS <= 0.900","application, no order",has_action_60d,False,0.7883343245576968,-0.06365620845529284
+"revised Z: xgboost, PS <= 0.900","application, no order",days_since_last_order,False,,
+"revised Z: xgboost, PS <= 0.900","application, no order",never_order,False,,
+"revised Z: xgboost, PS <= 0.900","application, no order",days_since_last_promo,False,-0.6233366570842039,-0.080050135337671
+"revised Z: xgboost, PS <= 0.900","application, no order",never_promo,False,0.7013580673779573,0.07997422347442233
+"revised Z: xgboost, PS <= 0.900","application, no order",promoted_2021_05_14,True,0.02628900304693495,0.027148878002012076
+"revised Z: xgboost, PS <= 0.900","application, no order",n_accounts_before_t0,True,-0.053033128383191866,-0.44801343713141395
+"revised Z: xgboost, PS <= 0.900","application, no order",n_actions_7d,True,-0.03365719022736549,-0.07237863528072717
+"revised Z: xgboost, PS <= 0.900","application, no order",n_actions_30d,False,0.5524678757300613,-0.041527426166881
+"revised Z: xgboost, PS <= 0.900","application, no order",n_browse,False,-0.043442376701488324,-0.12277311616315383
+"revised Z: xgboost, PS <= 0.900","application, no order",n_add_to_cart,False,-0.03148714954551144,-0.10370686282717459
+"revised Z: xgboost, PS <= 0.900","application, no order",n_view_cart,False,-0.0917575878682257,-0.17041820476987324
+"revised Z: xgboost, PS <= 0.900","application, no order",n_checkout,False,-0.08474702446344815,-0.12917260813004797
+"revised Z: xgboost, PS <= 0.900","application, no order",n_promos,False,-0.9275123723514299,0.092903583303525
+"revised Z: xgboost, PS <= 0.900","application, no order",n_promos_7d,False,-0.0794835228971882,-0.00020077337784285283
+"revised Z: xgboost, PS <= 0.900","application, no order",n_promos_30d,True,0.45751114853716307,0.035239897161740454
+"revised Z: xgboost, PS <= 0.900","application, no order",n_catalog_mail,False,-1.1768206046988627,0.036247599357079704
+"revised Z: xgboost, PS <= 0.900","application, no order",n_campaign_click,False,0.03181114574764404,0.19296905742976325
+"revised Z: xgboost, PS <= 0.900","application, no order",n_email_click,False,4.8204061522456286e-05,0.2081944829929124
+"revised Z: xgboost, PS <= 0.900","application, no order",web_approved,True,-0.15724200220750634,-0.07390061568146278
+"revised Z: xgboost, PS <= 0.900","application, no order",phone_approved,True,0.301494941052349,0.1818917733845493
+"revised Z: xgboost, PS <= 0.900","application, no order",web_declined,True,0.30233406650866274,0.10056226398937808
+"revised Z: xgboost, PS <= 0.900","application, no order",third_party_preapplication,False,-0.05321063668322793,0.10646972459075629
+"revised Z: xgboost, PS <= 0.900","application, no order",web_order,False,,
+"revised Z: xgboost, PS <= 0.900","application, no order",phone_order,False,,
+"revised Z: xgboost, PS <= 0.900","application, no order",downpayment_placed,False,-0.0042298238733485295,0.005476383851990457
+"revised Z: xgboost, PS <= 0.900","application, no order",downpayment_cleared,False,-0.10470550141374974,-0.01967142131983873
+"revised Z: xgboost, PS <= 0.900","application, no order",account_activated,True,-0.3317733945452227,0.0011608336855807287
+"revised Z: xgboost, PS <= 0.900","application, no order",n_actions_days_8_to_30,True,0.6907594097084232,-0.006315557573357338
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_first_event,True,-0.44217024171567226,-0.06300703248123371
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_first_application,True,-0.4747501303993785,-0.049069201277410456
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_event,True,-0.5558436843172591,-0.08906885955729477
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_action,False,-0.5210470095837766,-0.05641736469675759
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",never_action,False,,
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",has_action_60d,False,0.24062140477666005,0.05643034599897087
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_order,True,-0.58914124804595,-0.023368589037553726
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",never_order,False,,
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",days_since_last_promo,False,-0.5369270455819034,-0.046297175415240116
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",never_promo,False,-0.31480095154976623,-0.10650731080719772
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",promoted_2021_05_14,True,0.04656299720938468,0.005580876633984249
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_accounts_before_t0,True,-0.18503847277623253,-0.08825457447900241
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_actions_7d,True,0.47293228414776284,-0.12213684285929703
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_actions_30d,False,0.33896423484438326,-0.1466573510198152
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_browse,False,-0.08454112060043217,-0.09171995282828221
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_add_to_cart,False,-0.09335186122222645,-0.12766157793150745
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_view_cart,False,-0.14891259519398645,-0.24388405420022186
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_checkout,False,-0.16026202035743756,-0.25287990550982126
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_promos,False,0.3128350273933656,0.12693901744508204
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_promos_7d,False,0.34306414480969727,-0.026572698145843943
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_promos_30d,True,0.4919666904474738,-0.0240594978070784
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_catalog_mail,False,-0.11413699151191403,0.03553628471852847
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_campaign_click,False,-0.0663708716557017,-0.024344970879128233
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_email_click,False,0.05038399163048488,-0.05120779486135515
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",web_approved,True,-0.24664116272834016,0.09273655631020294
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",phone_approved,True,0.2686667679173233,0.11535988274012787
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",web_declined,True,0.3444706957827987,-0.07477798768487433
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",third_party_preapplication,False,-0.09307310485776255,-0.10611435681399971
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",web_order,True,-0.1643985198556158,-0.026167336346950613
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",phone_order,True,0.18357649568579887,0.006819204477886248
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",downpayment_placed,True,-0.29508633824452585,-0.07839774704792243
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",downpayment_cleared,True,0.023161350326309702,0.0008728408035683764
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",account_activated,True,-0.7786029964533123,0.03692257538988252
+"revised Z: xgboost, PS <= 0.900","ordered, not shipped",n_actions_days_8_to_30,True,0.09185515009320794,-0.10186976293244629
+revised Z: logistic,"application, no order",days_since_first_event,True,-0.8059380862321986,0.3942835816001708
+revised Z: logistic,"application, no order",days_since_first_application,True,-0.8056932166015889,0.4015191584673657
+revised Z: logistic,"application, no order",days_since_last_event,True,-0.4702269083395465,0.31440076545421985
+revised Z: logistic,"application, no order",days_since_last_action,False,-0.5768973359128858,0.24652850703087012
+revised Z: logistic,"application, no order",never_action,False,-0.003108773197727316,0.03224336794806146
+revised Z: logistic,"application, no order",has_action_60d,False,0.4375025481882441,-0.28965195028854424
+revised Z: logistic,"application, no order",days_since_last_order,False,,
+revised Z: logistic,"application, no order",never_order,False,,
+revised Z: logistic,"application, no order",days_since_last_promo,False,-0.9200099221738199,0.4511018555970252
+revised Z: logistic,"application, no order",never_promo,False,-0.1636304405423571,-0.46109419854066186
+revised Z: logistic,"application, no order",promoted_2021_05_14,True,1.1042595069534464,-0.18941278353038257
+revised Z: logistic,"application, no order",n_accounts_before_t0,True,-0.06894288675327244,0.0013087966233821908
+revised Z: logistic,"application, no order",n_actions_7d,True,-0.2090830334170786,-0.03606935916223643
+revised Z: logistic,"application, no order",n_actions_30d,False,0.0708911264625632,-0.3632398308607749
+revised Z: logistic,"application, no order",n_browse,False,-0.08394939717456168,0.048727457787367645
+revised Z: logistic,"application, no order",n_add_to_cart,False,-0.09270665482003207,0.05342005656254214
+revised Z: logistic,"application, no order",n_view_cart,False,-0.16457807400148206,0.06354888538308401
+revised Z: logistic,"application, no order",n_checkout,False,-0.1594865543600631,0.0512614732447147
+revised Z: logistic,"application, no order",n_promos,False,-0.34999200398857827,0.5343162356806219
+revised Z: logistic,"application, no order",n_promos_7d,False,0.49471311484064284,-0.16937906628390348
+revised Z: logistic,"application, no order",n_promos_30d,True,0.4673080832231046,-0.17028310694009377
+revised Z: logistic,"application, no order",n_catalog_mail,False,-0.5639014920893409,0.13117189648438526
+revised Z: logistic,"application, no order",n_campaign_click,False,0.08102779836923091,0.18114455872454643
+revised Z: logistic,"application, no order",n_email_click,False,0.016721798454998656,0.24316900096033411
+revised Z: logistic,"application, no order",web_approved,True,0.10788808297728919,-0.0058497074167179735
+revised Z: logistic,"application, no order",phone_approved,True,-0.02011960730253469,0.001296355480334748
+revised Z: logistic,"application, no order",web_declined,True,-0.07190896135716993,-0.07528286594829618
+revised Z: logistic,"application, no order",third_party_preapplication,False,-0.019783700616577967,0.06894031389909323
+revised Z: logistic,"application, no order",web_order,False,,
+revised Z: logistic,"application, no order",phone_order,False,,
+revised Z: logistic,"application, no order",downpayment_placed,False,-0.011711305741211169,0.0003805738455957224
+revised Z: logistic,"application, no order",downpayment_cleared,False,-0.10605969294104418,-0.00127843573448432
+revised Z: logistic,"application, no order",account_activated,True,-0.395253957546802,-0.005872455941221158
+revised Z: logistic,"application, no order",n_actions_days_8_to_30,True,0.21330366825597372,-0.418731364831224
+revised Z: logistic,"ordered, not shipped",days_since_first_event,True,-0.09852236723312087,0.6402212016271058
+revised Z: logistic,"ordered, not shipped",days_since_first_application,True,-0.09029777101370837,0.6533195196331404
+revised Z: logistic,"ordered, not shipped",days_since_last_event,True,0.10891076058484747,0.7790878890397509
+revised Z: logistic,"ordered, not shipped",days_since_last_action,False,0.057269009664395035,0.6186301376384588
+revised Z: logistic,"ordered, not shipped",never_action,False,,
+revised Z: logistic,"ordered, not shipped",has_action_60d,False,-0.2298592405157512,-0.431602234151914
+revised Z: logistic,"ordered, not shipped",days_since_last_order,True,-0.08261391087387172,0.7037431249086739
+revised Z: logistic,"ordered, not shipped",never_order,False,,
+revised Z: logistic,"ordered, not shipped",days_since_last_promo,False,-0.044741278244579484,0.771535568672345
+revised Z: logistic,"ordered, not shipped",never_promo,False,-0.26346689956652425,-0.5619238829756219
+revised Z: logistic,"ordered, not shipped",promoted_2021_05_14,True,0.19681986723553635,-0.017290861753010804
+revised Z: logistic,"ordered, not shipped",n_accounts_before_t0,True,-0.1872536890769282,-0.0011723988651189054
+revised Z: logistic,"ordered, not shipped",n_actions_7d,True,-0.13136878111955821,-0.7303987959385638
+revised Z: logistic,"ordered, not shipped",n_actions_30d,False,-0.23468208215496672,-0.4082370281010381
+revised Z: logistic,"ordered, not shipped",n_browse,False,-0.3502305522197423,-0.055381591027258065
+revised Z: logistic,"ordered, not shipped",n_add_to_cart,False,-0.45743601128297606,-0.13523258676365477
+revised Z: logistic,"ordered, not shipped",n_view_cart,False,-0.5384455967512134,-0.04512508246189885
+revised Z: logistic,"ordered, not shipped",n_checkout,False,-0.6293823226693023,-0.07711368694852228
+revised Z: logistic,"ordered, not shipped",n_promos,False,0.09193223164109181,0.1397968601992085
+revised Z: logistic,"ordered, not shipped",n_promos_7d,False,-0.02306745374486866,-1.0843779204955257
+revised Z: logistic,"ordered, not shipped",n_promos_30d,True,-0.05920428850208556,-0.7188747607965237
+revised Z: logistic,"ordered, not shipped",n_catalog_mail,False,-0.07836431257316752,-0.0007660317612730375
+revised Z: logistic,"ordered, not shipped",n_campaign_click,False,-0.13781579371612748,0.023562460517854364
+revised Z: logistic,"ordered, not shipped",n_email_click,False,-0.009022533556618957,0.11012347362411044
+revised Z: logistic,"ordered, not shipped",web_approved,True,-0.41668756415505853,0.09823414567701137
+revised Z: logistic,"ordered, not shipped",phone_approved,True,0.4401732231083398,-0.09891245281769391
+revised Z: logistic,"ordered, not shipped",web_declined,True,0.03981947405892712,-0.09829251624126138
+revised Z: logistic,"ordered, not shipped",third_party_preapplication,False,-0.18564995472250984,-0.00893380158189007
+revised Z: logistic,"ordered, not shipped",web_order,True,-1.3044113942643183,0.003247670837872538
+revised Z: logistic,"ordered, not shipped",phone_order,True,1.284603501472731,0.010673512812321621
+revised Z: logistic,"ordered, not shipped",downpayment_placed,True,-0.918652013440955,0.159884073687639
+revised Z: logistic,"ordered, not shipped",downpayment_cleared,True,-0.5529911147207067,0.1594382660339085
+revised Z: logistic,"ordered, not shipped",account_activated,True,-1.6365397863124433,0.23287192690594835
+revised Z: logistic,"ordered, not shipped",n_actions_days_8_to_30,True,-0.21127491401219436,0.010500349890315263
