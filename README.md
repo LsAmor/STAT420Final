@@ -6,7 +6,10 @@ Code for the STATS 420 Causal Inference final project (Option A: Fingerhut custo
 
 ## Research question
 
-On May 18, 2021, at 07:00 UTC, Fingerhut began a six-minute promotion wave. Among the customer-account journeys that received a promotion, did it change the probability of a first shipment within 30 days? Did that effect differ by the journey's stage at the start of the wave?
+On 2021-05-18 at 07:00 UTC, Fingerhut sent a wave of promotions. This project asks two questions about the journeys in the cohort below that received one:
+
+1. Compared with not receiving this promotion, how did receiving it affect the probability of a first recorded shipment within 30 days?
+2. Does this effect differ between journeys with an application but no order and journeys with an order but no shipment?
 
 | Item | Definition |
 | --- | --- |
